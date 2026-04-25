@@ -64,8 +64,8 @@ User Query
 ### 1. Clone the Repository
 
 \`\`\`bash
-git clone https://github.com/KPandya1903/cf_ai_doc-explorer-for-CloudFlare.git
-cd cf_ai_doc-explorer-for-CloudFlare
+git clone https://github.com/KPandya1903/DocLens.git
+cd DocLens
 \`\`\`
 
 ### 2. Install Dependencies
@@ -147,7 +147,7 @@ This will:
 ## 📁 Project Structure
 
 \`\`\`
-cf_ai_doc-explorer/
+DocLens/
 ├── src/
 │   ├── server.ts              # Cloudflare Worker + Durable Object
 │   ├── app.tsx                # React chat interface
@@ -384,7 +384,7 @@ MIT
 ## 📞 Support
 
 For issues and questions:
-- Open an issue on [GitHub](https://github.com/KPandya1903/cf_ai_doc-explorer-for-CloudFlare/issues)
+- Open an issue on [GitHub](https://github.com/KPandya1903/DocLens/issues)
 - Check [Cloudflare Developers Discord](https://discord.gg/cloudflaredev)
 
 ---
